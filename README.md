@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `decant` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # decant
 
 **Parsing untrusted YAML safely — `safe_load`, not `load` — proven both ways in CI.**
